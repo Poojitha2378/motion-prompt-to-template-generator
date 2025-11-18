@@ -1,0 +1,31 @@
+{
+  "template_type": "runway_ml",
+  "metadata": {
+    "description": "RunwayML JSON config for quick titling animations"
+  },
+  "scene": {
+    "duration": 8,
+    "canvas": {
+      "width": 1080,
+      "height": 1080
+    },
+    "tracks": [
+      {
+        "type": "text",
+        "label": "Title",
+        "content": "Editable text",
+        "position": [0.5, 0.5],
+        "style": {
+          "fill": "#ffffff",
+          "font_size": 64
+        },
+        "effects": ["fade"]
+      }
+    ]
+  },
+  "controls": {
+    "brand_color": "#ffffff",
+    "animation_type": "fade",
+    "text_position": "center"
+  }
+}

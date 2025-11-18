@@ -1,0 +1,36 @@
+{
+  "template_type": "after_effects",
+  "metadata": {
+    "description": "Editable control file for an Adobe After Effects mogrt-style animation"
+  },
+  "composition": {
+    "duration": 10,
+    "resolution": "1920x1080",
+    "frame_rate": 30,
+    "layers": [
+      {
+        "type": "shape",
+        "name": "Background",
+        "color": "#000000",
+        "animation": "none"
+      },
+      {
+        "type": "text",
+        "name": "Headline",
+        "content": "Edit me",
+        "normalized_position": [0.5, 0.5],
+        "color": "#ffffff",
+        "animation": "fade"
+      }
+    ]
+  },
+  "controls": {
+    "brand_color": "#ffffff",
+    "animation_type": "fade",
+    "text_position": "center",
+    "export_settings": {
+      "format": "mov",
+      "alpha": true
+    }
+  }
+}
